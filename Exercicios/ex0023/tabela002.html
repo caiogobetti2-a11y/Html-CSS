@@ -10,15 +10,18 @@
     }
     table{
       width: 500px;
+      border-collapse: collapse;
     }
     td, th{
       border: 1px solid black;
-      border-collapse: collapse;
       padding: 10px;
     }
     thead, tfoot{
       background-color: black;
       color: white;
+    }
+    td.num{
+      text-align: right;
     }
   </style>
 </head>
@@ -33,20 +36,43 @@
     </thead>
     <tbody>
       <tr>
-        <td>saopaulo</td>
-        <td>45 919 045</td>
+        <td>sao paulo</td>
+        <td class="num">45 919 045</td>
       </tr>
       <tr>
-        <td>minasgerais</td>
-        <td>21 168 791</td>
+        <td>minas gerais</td>
+        <td class="num">21 168 791</td>
       </tr>
       <tr>
-        <td>riodejaneiro</td>
-        <td>17 264 943</td>
+        <td>rio de janeiro</td>
+        <td class="num">17 264 943</td>
+      </tr>
+      <tr>
+        <td>bahia</td>
+        <td class="num">14 873 064</td>
+      </tr>
+      <tr>
+        <td>parana</td>
+        <td class="num">11 433 957</td>
+      </tr>
+      <tr>
+        <td>rio grande do sul</td>
+        <td class="num">11 377 239</td>
+      </tr>
+      <tr>
+        <td>pernambuco</td>
+        <td class="num">9 557 071</td>
+      </tr>
+      <tr>
+        <td>ceara</td>
+        <td class="num">9 132 078</td>
       </tr>
     </tbody>
     <tfoot>
-      tr
+      <tr>
+        <td>População total</td>
+        <td class="num">140 726 188</td>
+      </tr>
     </tfoot>
   </table>
 </body>
